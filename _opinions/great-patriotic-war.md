@@ -5,6 +5,8 @@ slug: great-patriotic-war
 date: 2026-03-16
 header:
   teaser: /images/opinions/2.jpg
+title_font: ruslan
+listing_font: ruslan
 share: false
 pagination: false
 ---
