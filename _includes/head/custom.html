@@ -5,7 +5,7 @@
 <!-- Space Grotesk and Space Mono fonts from Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Stardos+Stencil:wght@700&family=Ruslan+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Stardos+Stencil:wght@700&family=Ruslan+Display&family=Special+Elite&display=swap" rel="stylesheet">
 
 <!-- Custom CSS for font optimization -->
 <style>
@@ -223,6 +223,51 @@ html[data-theme="dark"] .opinion-article-crest {
   text-transform: none;
   letter-spacing: 0.02em;
   line-height: 1.2;
+}
+
+/* Section headings follow the post title font (title_font: ruslan) */
+.page__content.page__content--ruslan h2,
+.page__content.page__content--ruslan h3,
+.page__content.page__content--ruslan h4 {
+  font-family: "Ruslan Display", serif;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+/* Opinion figures: number badge on the image, centred archival-style caption */
+.gpw-fig { position: relative; }
+.gpw-fig > .pic-num,
+.gpw-encirc__imgwrap > .pic-num {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  padding: 0.18em 0.5em 0.12em;
+  font-family: "Ruslan Display", serif;
+  font-size: 0.85rem;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: #fff;
+  background: rgba(165, 28, 28, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 3px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+.gpw-encirc__imgwrap { position: relative; }
+.gpw-fig figcaption {
+  flex: 0 0 100%;
+  width: 100%;
+  margin-top: 0.55em;
+  text-align: center;
+  font-family: "Special Elite", "Courier New", monospace;
+  font-style: normal;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  color: var(--global-text-color-light);
 }
 
 .page__date--opinion {

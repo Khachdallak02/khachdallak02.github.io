@@ -15,36 +15,36 @@ pagination: false
 
 **Historically**, the Great Patriotic War was part of the 2nd World War and constituted the largest military confrontation in history between the Soviet Union and Axis powers on the European side ⚔️. In this article, we will take the Soviet Union's perspective and, instead of focusing on the entire WW2, focus specifically on the Great Patriotic War. Let's start from the political and economic situation in the Soviet Union in the 1930s and **how Hearts of Iron IV represents it**.
 
-<figure style="max-width: 90%;">
-  <img src="/images/opinions/great-patriotic-war/image1.jpeg" alt="Soviet soldier with red banner" style="width: 100%;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 1. Soviet soldier with red banner.</figcaption>
+<figure class="gpw-fig" style="max-width: 90%;" data-pic="1">
+  <img src="/images/opinions/great-patriotic-war/image1.jpeg" alt="Soviet soldier with red banner" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 1</span>
+  <figcaption>Soviet soldier with red banner.</figcaption>
 </figure>
 
 ## Political life (Great Purge and Stalin's paranoia)
 
 In the 30s and 40s social-political life was, to say the least, super unstable. After having secured power, Stalin was quite worried about potential saboteurs, counter-revolutionaries, spies, and so on. Being "worried" about potential activities against him, he gave the green light to a period of extremely harsh political repression among civilians, the military and even the Communist party: a period later called **"The Great Purge"**.
 
-<figure style="float: right; margin: 0 0 1em 1em; max-width: 320px;">
-  <img src="/images/opinions/great-patriotic-war/image3.png" alt="Portraits purged in the game" style="width: 100%;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 2. Some of the figures Stalin purged in my playthrough.</figcaption>
+<figure class="gpw-fig" style="float: right; margin: 0 0 1em 1em; max-width: 320px;" data-pic="2">
+  <img src="/images/opinions/great-patriotic-war/image3.png" alt="Portraits purged in the game" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 2</span>
+  <figcaption>Some of the figures Stalin purged in my playthrough.</figcaption>
 </figure>
 
 **In Hearts of Iron IV**, the Great Purge is represented by a Paranoia system. If Stalin's Paranoia (he was the Soviet leader) reaches a certain level, he will start killing random generals, commanders, and political figures, but you can spend resources to lower Paranoia. For example, you can forge a satisfactory production report for Stalin; he will be happy, but you lose economic potential, since faking reports is not the most optimal way to run the economy. It's an interesting system where you want to minimize the number of people killed (since generals, economists, and advisors might be useful for the country) while sacrificing a minimum amount of resources. The game teaches that authoritarian paranoia cannot come without a severe drawback for the economy and the army, which is exactly what ended up happening historically. In Picture 2, you can see the people Stalin ended up killing in "my universe" of the game.
 
 <div style="clear: both;"></div>
 
-<figure style="max-width: 65%; margin: 0 auto;">
-  <img src="/images/opinions/great-patriotic-war/image2.png" alt="Political Paranoia event window" style="width: 100%;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 3. The Paranoia system and the options to lower it: forged production reports and inspections in the army, navy, and air force.</figcaption>
+<figure class="gpw-fig" style="max-width: 65%; margin: 0 auto;" data-pic="3">
+  <img src="/images/opinions/great-patriotic-war/image2.png" alt="Political Paranoia event window" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 3</span>
+  <figcaption>The Paranoia system and the options to lower it: forged production reports and inspections in the army, navy, and air force.</figcaption>
 </figure>
 
 <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin: 0.75em 0 1em 0;">
   <div style="flex: 1 1 260px; min-width: 0;">
     <p style="margin: 0;"><strong>Historically</strong>, the Soviets even went as far as sending operatives to kill Stalin's main political rival Trotsky, who had escaped to Mexico. <strong>In the game</strong>, to stop the purge you have to run a similar operation to raid Trotsky's villa in Mexico and assassinate him (see Picture 4).</p>
   </div>
-  <figure style="flex: 0 0 auto; max-width: 320px; width: 100%; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image4.png" alt="Raid Trotsky's villa operation in Mexico" style="width: 100%;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 4. In-game operation to raid Trotsky's villa in Mexico and assassinate him.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; max-width: 320px; width: 100%; margin: 0;" data-pic="4">
+    <img src="/images/opinions/great-patriotic-war/image4.png" alt="Raid Trotsky's villa operation in Mexico" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 4</span>
+    <figcaption>In-game operation to raid Trotsky's villa in Mexico and assassinate him.</figcaption>
   </figure>
 </div>
 
@@ -54,9 +54,9 @@ After many old generals were purged, they were replaced by a new, less experienc
 
 <div style="clear: both;"></div>
 
-<figure style="max-width: 100%;">
-  <img src="/images/opinions/great-patriotic-war/image6.png" alt="Spy network and map" style="width: 100%;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 5. Soviet spy network in Germany before the war started.</figcaption>
+<figure class="gpw-fig" style="max-width: 100%;" data-pic="5">
+  <img src="/images/opinions/great-patriotic-war/image6.png" alt="Spy network and map" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 5</span>
+  <figcaption>Soviet spy network in Germany before the war started.</figcaption>
 </figure>
 
 ## Economy
@@ -65,24 +65,24 @@ After many old generals were purged, they were replaced by a new, less experienc
   <div style="flex: 1 1 320px; min-width: 0;">
     <p style="margin: 0;"><strong>Historically</strong>, before the 20th century the Russian Empire was always behind other European economies in industrialization (slavery in Russia ended only in 1861, for example). When the Russian Empire collapsed, civil war followed and deepened the economic crisis. In the 1920s the Soviet economy was in ruins. The response was heavy industrialization through <strong>five-year plans</strong>: goals set for five-year periods. <strong>In the game</strong> you can take national focuses that enact five-year plans, giving you economic bonuses that reflect the plan you commit to (see Picture 6). In later decades the targets were often set deliberately low so that &quot;overfulfilling&quot; the plan could be packaged as propaganda, and after the Second World War five-year plans were widely seen as a symbol of Soviet corruption. In the 1920s and 1930s, however, they still represented a genuine step forward.</p>
   </div>
-  <figure style="flex: 0 0 auto; max-width: 300px; width: 100%; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image9.png" alt="Five Year Plan effects" style="width: 100%;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 6. The Five Year Plan in the game: its mixed effects on production efficiency, factory output, and military construction speed.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; max-width: 300px; width: 100%; margin: 0;" data-pic="6">
+    <img src="/images/opinions/great-patriotic-war/image9.png" alt="Five Year Plan effects" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 6</span>
+    <figcaption>The Five Year Plan in the game: its mixed effects on production efficiency, factory output, and military construction speed.</figcaption>
   </figure>
 </div>
 
-<figure style="max-width: 100%;">
-  <img src="/images/opinions/great-patriotic-war/image7.png" alt="Soviet factory interior" style="width: 100%;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 7. Industrialization in the 20th century.</figcaption>
+<figure class="gpw-fig" style="max-width: 100%;" data-pic="7">
+  <img src="/images/opinions/great-patriotic-war/image7.png" alt="Soviet factory interior" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 7</span>
+  <figcaption>Industrialization in the 20th century.</figcaption>
 </figure>
 
 <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin: 0.75em 0 1em 0;">
   <div style="flex: 1 1 280px; min-width: 0; padding-left: clamp(1.25rem, 5vw, 3.5rem); box-sizing: border-box;">
     <p style="margin: 0;">Another long-term piece of the economy was academic research: the Russian Academy of Sciences, founded in the 1700s, became the USSR’s top scientific body, and national academies later spread to the Union republics. <strong>Hearts of Iron IV</strong> lets you build additional national academies for faster research and more technologies; investments that can pay off later in the war (see Picture 8).</p>
   </div>
-  <figure style="flex: 0 0 auto; max-width: 340px; width: 100%; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image10.png" alt="National Academies of Sciences" style="width: 100%;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 8. Building National Academies of Sciences in the republics, as the Russian Academy and later Union republics did historically.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; max-width: 340px; width: 100%; margin: 0;" data-pic="8">
+    <img src="/images/opinions/great-patriotic-war/image10.png" alt="National Academies of Sciences" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 8</span>
+    <figcaption>Building National Academies of Sciences in the republics, as the Russian Academy and later Union republics did historically.</figcaption>
   </figure>
 </div>
 
@@ -90,9 +90,9 @@ After many old generals were purged, they were replaced by a new, less experienc
   <div style="flex: 1 1 280px; min-width: 0;">
     <p style="margin: 0;"><strong>Historically</strong>, before the war the Red Army fielded a bewildering mix of tanks and aircraft, often with incompatible spare parts. That fragmentation made maintenance harder - some components were built at only a handful of plants, so losing a factory could strand hundreds of machines. The USSR responded by consolidating military industry. <strong>In the game</strong> you can do the same: merge plants and streamline production (see Picture 9).</p>
   </div>
-  <figure style="flex: 1 1 380px; max-width: min(440px, 100%); width: 100%; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image11.png" alt="Merge Plant decisions" style="width: 100%;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 9. Merging factories to simplify production, as the Soviets did when unique spare parts became a liability.</figcaption>
+  <figure class="gpw-fig" style="flex: 1 1 380px; max-width: min(440px, 100%); width: 100%; margin: 0;" data-pic="9">
+    <img src="/images/opinions/great-patriotic-war/image11.png" alt="Merge Plant decisions" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 9</span>
+    <figcaption>Merging factories to simplify production, as the Soviets did when unique spare parts became a liability.</figcaption>
   </figure>
 </div>
 
@@ -102,9 +102,9 @@ After many old generals were purged, they were replaced by a new, less experienc
   <div style="flex: 1 1 280px; min-width: 0;">
     <p style="margin: 0;"><strong>Historically</strong>, in the 1930s the Soviet government funded attempts to set world aviation records. The press treated record flights as proof the country was moving ahead, and the pilots who set them became celebrities. However, behind that, the air force was in worse shape than it looked: bad management, waste, poor equipment, and crews with almost no flying time. As a result, in early 1941 the air force was still losing about two or three planes a day to accidents alone. Women were banned from pilot training, and so were men who were not Communist Party members. Even worse, before the war, 15% of pilots had flown a plane only <strong>once</strong>. When the Germans invaded, that showed up instantly: on the Belarusian Front the Soviets lost more than 1,100 planes in one day, well over a quarter of what they had in that sector. For the first year the Soviets effectively lost the air war. After that, more planes, better training, opening pilot jobs to more people, and help from the Allies slowly reversed that.</p>
   </div>
-  <figure style="flex: 0 0 auto; max-width: 280px; width: 100%; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image12.png" alt="Soviet Air Force modifiers" style="width: 100%;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 10. The game's Soviet Air Force penalties reflect the historical reality: high accident rates, inexperience.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; max-width: 280px; width: 100%; margin: 0;" data-pic="10">
+    <img src="/images/opinions/great-patriotic-war/image12.png" alt="Soviet Air Force modifiers" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 10</span>
+    <figcaption>The game's Soviet Air Force penalties reflect the historical reality: high accident rates, inexperience.</figcaption>
   </figure>
 </div>
 
@@ -112,15 +112,15 @@ After many old generals were purged, they were replaced by a new, less experienc
   <div style="flex: 1 1 280px; min-width: 0;">
     <p style="margin: 0;">The Soviet air force has a special mechanic in <strong>Hearts of Iron IV</strong>. You start with a heavy penalty (see Picture 10) but you can improve it slowly with historical or non-historical decisions. One I took was to allow women into the air force. The game then lets you recruit the famous women bomber pilots known as the <strong>Night Witches</strong> (<em>Ночные ведьмы</em>; see Pictures 11 and 12). Sabaton even has a song about them: <a href="https://youtu.be/jcemHIqmkYI">Night Witches</a>.</p>
   </div>
-  <figure style="flex: 0 0 auto; max-width: 340px; width: 100%; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image14.jpeg" alt="Night Witches portrait triptych" style="width: 100%;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 11. Night Witches (from left to right): Lydia Litvyak; Yevdokiya Nikulina; Mariya Ivanovna Dolina.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; max-width: 340px; width: 100%; margin: 0;" data-pic="11">
+    <img src="/images/opinions/great-patriotic-war/image14.jpeg" alt="Night Witches portrait triptych" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 11</span>
+    <figcaption>Night Witches (from left to right): Lydia Litvyak; Yevdokiya Nikulina; Mariya Ivanovna Dolina.</figcaption>
   </figure>
 </div>
 
-<figure style="max-width: 100%;">
-  <img src="/images/opinions/great-patriotic-war/image13.png" alt="Air wings in Moscow" style="width: 100%;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 12. The 586th, 587th, and 588th female air regiments in the Moscow region; the 588th became the famous Night Witches.</figcaption>
+<figure class="gpw-fig" style="max-width: 100%;" data-pic="12">
+  <img src="/images/opinions/great-patriotic-war/image13.png" alt="Air wings in Moscow" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 12</span>
+  <figcaption>The 586th, 587th, and 588th female air regiments in the Moscow region; the 588th became the famous Night Witches.</figcaption>
 </figure>
 
 ## Symbols of victory: T-34s, Katyusha, Cossack cavalry, and Zhukov 🎖️
@@ -137,25 +137,25 @@ After many old generals were purged, they were replaced by a new, less experienc
     <p style="margin: 2.35em 0 0 0;">A famous tactic was the <strong>column ambush</strong>, a type of <strong>convoy ambush</strong> on a narrow road: hide tanks at the roadside, knock out the <strong>lead and trail</strong> German tanks, and trap the vehicles in between; <strong>Picture 17</strong> sketches that.</p>
   </div>
   <div style="flex: 0 0 auto; max-width: 380px; width: 100%; display: flex; flex-direction: column; gap: 1rem;">
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image29.png" alt="T-34 tanks on the assembly line" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 13. T-34 production line.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="13">
+      <img src="/images/opinions/great-patriotic-war/image29.png" alt="T-34 tanks on the assembly line" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 13</span>
+      <figcaption>T-34 production line.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image15.png" alt="588th Night Bomber Regiment in game" style="width: 100%;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 14. T34 in the tank designer.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="14">
+      <img src="/images/opinions/great-patriotic-war/image15.png" alt="588th Night Bomber Regiment in game" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 14</span>
+      <figcaption>T34 in the tank designer.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image16.jpeg" alt="Soviet aviation" style="width: 100%;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 15. Entrenched T-34.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="15">
+      <img src="/images/opinions/great-patriotic-war/image16.jpeg" alt="Soviet aviation" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 15</span>
+      <figcaption>Entrenched T-34.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image22.jpg" alt="Soviet tankers with their entrenched tank" style="width: 100%;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 16. Soviet tankers with their entrenched tank.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="16">
+      <img src="/images/opinions/great-patriotic-war/image22.jpg" alt="Lieutenant Mikhail Kitiya beside his camouflaged T-34 near Stalingrad, 1942" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 16</span>
+      <figcaption>Lieutenant Mikhail Kitiya of the 90th Tank Brigade beside his camouflaged T-34 near Stalingrad, 1942, with senior sergeant Alexander Savin in the hatch. Kitiya and his crew were killed in battle on 25 October 1942. Photo: Arkady Shaikhet.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image17.png" alt="Air wing roster" style="width: 100%;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 17. Column ambush: first and last tanks in the column get hit; the vehicles in between are stuck.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="17">
+      <img src="/images/opinions/great-patriotic-war/image17.png" alt="Air wing roster" style="width: 100%;" /><span class="pic-num" aria-hidden="true">№ 17</span>
+      <figcaption>Column ambush: first and last tanks in the column get hit; the vehicles in between are stuck.</figcaption>
     </figure>
   </div>
 </div>
@@ -168,13 +168,13 @@ After many old generals were purged, they were replaced by a new, less experienc
     <p style="margin: 2.75em 0 0 0;">Many people from post-Soviet countries should also know the famous song <em>Katyusha</em>: <a href="https://youtu.be/MLg83QMmlGs">original</a>. The game has its remastered version: <a href="https://youtu.be/xSjnN39Qhmc">HoI4 Katyusha</a>. And I also like the Rammstein version in German: <a href="https://youtu.be/khgJftnrNw0">Rammstein Katyusha</a>.</p>
   </div>
   <div style="flex: 0 0 auto; max-width: 340px; width: 100%; display: flex; flex-direction: column; gap: 0.85rem;">
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image19.jpeg" alt="Column ambush tactic diagram" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 18. Katyusha salvo.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="18">
+      <img src="/images/opinions/great-patriotic-war/image19.jpeg" alt="Column ambush tactic diagram" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 18</span>
+      <figcaption>Katyusha salvo.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image18.jpeg" alt="T-34 tank designer in Hearts of Iron IV" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 19. Panzerwerfer 42.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="19">
+      <img src="/images/opinions/great-patriotic-war/image18.jpeg" alt="T-34 tank designer in Hearts of Iron IV" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 19</span>
+      <figcaption>Panzerwerfer 42.</figcaption>
     </figure>
   </div>
 </div>
@@ -187,13 +187,13 @@ After many old generals were purged, they were replaced by a new, less experienc
     <p style="margin: 2.75em 0 0 0;">The cavalry was still used in the Second World War, mostly for mobility; in combat they often fought on foot. <strong>In the game</strong> you can restore and recreate Cossack units (see <strong>Picture 21</strong>).</p>
   </div>
   <div style="flex: 0 0 auto; max-width: 340px; width: 100%; display: flex; flex-direction: column; gap: 0.85rem;">
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image20.jpeg" alt="Cossack cavalry, 19th-century illustration" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 20. Cossack cavalry; 19th-century.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="20">
+      <img src="/images/opinions/great-patriotic-war/image20.jpeg" alt="Józef Brandt, The Capture of a Caucasian Chief: Cossacks on horseback with a captured chief" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 20</span>
+      <figcaption>Józef Brandt, <em>The Capture of a Caucasian Chief</em> (oil on canvas). Brandt (1841–1915) was a Polish painter of the Munich school, best known for his Cossack and steppe battle scenes.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image21.png" alt="Cossack cavalry division template in Hearts of Iron IV division designer" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 21. Cossack cavalry division in the division designer.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="21">
+      <img src="/images/opinions/great-patriotic-war/image21.png" alt="Cossack cavalry division template in Hearts of Iron IV division designer" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 21</span>
+      <figcaption>In the game, the Restore Cossack Units focus gives cavalry +5% attack and speed, makes Lev Dovator a general and creates four cavalry divisions in Moscow; below, the Kazachya Kavaleriyskaya (Cossack cavalry) division in the division designer.</figcaption>
     </figure>
   </div>
 </div>
@@ -207,20 +207,20 @@ According to Ethan Arsht's WAR scores, **Georgy Zhukov** ranks as the 9th best m
 
   </div>
   <div style="flex: 0 0 auto; width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 0.85rem;">
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image23.png" alt="Cossack cavalry division template in game" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 22. Full-width view of the Cossack division template UI (same asset family as Picture 21).</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="22">
+      <img src="/images/opinions/great-patriotic-war/image23.png" alt="Cossack cavalry division template in game" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 22</span>
+      <figcaption>The top 10 generals in history by Ethan Arsht's WAR scores: Napoleon first, and Georgy Zhukov 9th, the only Second World War commander on the list.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image22.jpeg" alt="German mobile rocket artillery Panzerwerfer" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 23. German mobile rocket artillery (e.g. Panzerwerfer 42): the Axis copy of the Katyusha idea, with mixed success.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="23">
+      <img src="/images/opinions/great-patriotic-war/image22.jpeg" alt="German mobile rocket artillery Panzerwerfer" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 23</span>
+      <figcaption>Georgy Zhukov studying a map at the front.</figcaption>
     </figure>
   </div>
 </div>
 
-<figure style="max-width: min(720px, 85%); margin: 0 auto 1.25rem auto;">
-  <img src="/images/opinions/great-patriotic-war/image100.png" alt="Ethan Arsht cumulative WAR chart for Napoleon Bonaparte across his major battles" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 24. Ethan Arsht's <em>Wins Above Replacement</em> (WAR) for Napoleon: cumulative score across his battles (chart title “Napoleon”, 38 wins, 0 losses, 5 draws). The rising line is cumulative WAR; small bars are each battle’s contribution (blue positive, red negative, e.g. Waterloo).</figcaption>
+<figure class="gpw-fig" style="max-width: min(720px, 85%); margin: 0 auto 1.25rem auto;" data-pic="24">
+  <img src="/images/opinions/great-patriotic-war/image100.png" alt="Ethan Arsht cumulative WAR chart for Napoleon Bonaparte across his major battles" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 24</span>
+  <figcaption>Ethan Arsht's chart of Napoleon's cumulative WAR across his battles. The line climbs almost every battle; the red bars are the few where he did worse than a replacement-level general would have, such as Aspern-Essling, Leipzig and Waterloo.</figcaption>
 </figure>
 
 <div style="clear: both;"></div>
@@ -236,17 +236,17 @@ According to Ethan Arsht's WAR scores, **Georgy Zhukov** ranks as the 9th best m
 
   </div>
   <div style="flex: 0 0 auto; width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 0.85rem;">
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image25.jpeg" alt="Soviet troops advancing with red flag" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 25. Soviet troops advancing under the red flag; Zhukov led the offensives that turned the tide at Moscow, Stalingrad, and Berlin.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="25">
+      <img src="/images/opinions/great-patriotic-war/image25.jpeg" alt="Soviet troops advancing with red flag" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 25</span>
+      <figcaption>Soviet soldiers storming a hill under the red banner, past a wrecked German six-barrelled Nebelwerfer rocket launcher (Soviet painting).</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image24.jpeg" alt="Cossack cavalry in the Second World War" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 26. Cossack cavalry in the Second World War: mobility and fighting on foot, as in the main text above.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="26">
+      <img src="/images/opinions/great-patriotic-war/image24.jpeg" alt="Cossack cavalry in the Second World War" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 26</span>
+      <figcaption>A German soldier wearing a radio headset directs a Panther tank. German tanks all carried radios, while in 1941 most Soviet tanks had none, one reason German armour coordinated so much better early in the war.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image26.png" alt="WAR scores ranking Zhukov" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 27. Ethan Arsht's WAR scores rank Zhukov 9th among military generals in history and the only WW2 general on that list.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="27">
+      <img src="/images/opinions/great-patriotic-war/image26.png" alt="WAR scores ranking Zhukov" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 27</span>
+      <figcaption>Military deaths of the Second World War by front and year: about 10.6 million Soviet and 4.3 million German soldiers died on the Eastern Front, against under a million on each side in Western Europe and the Mediterranean. Chart by Sergey Mavrody (CC BY-SA).</figcaption>
     </figure>
   </div>
 </div>
@@ -259,9 +259,9 @@ According to Ethan Arsht's WAR scores, **Georgy Zhukov** ranks as the 9th best m
 After retreating about 1200 km, something had to be done. 🛡️ **Order 227** ("No step back") was Stalin's order to stop retreats: last stand. Civilians and factory workers were conscripted. In Stalingrad there were cases of tanks firing from the factory windows where they had been produced. **In history**, those who retreated could be sent to **Penal battalions** and used in the riskiest sectors, sometimes as a "human shield". **In the game** you don't play that in detail, but the pressure to hold the line is there. Before the war most Soviet industry was in the European part; when that was overrun, the USSR moved factories east. They recovered about 85% of capacity and could continue producing and eventually counterattack.
 
   </div>
-  <figure style="flex: 0 0 auto; width: 100%; max-width: 460px; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image28.png" alt="Forced pro-German demonstration in Minsk" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 28. Forced pro-German demonstration in Minsk; the text says "Hitler liberator" (with a possible spelling/grammar quirk :D ).</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; width: 100%; max-width: 460px; margin: 0;" data-pic="28">
+    <img src="/images/opinions/great-patriotic-war/image28.png" alt="Forced pro-German demonstration in Minsk" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 28</span>
+    <figcaption>In the game you can design a Shtrafnaya Chast (penal unit) division, a nod to the penal battalions created by Order 227 in July 1942.</figcaption>
   </figure>
 </div>
 
@@ -275,21 +275,21 @@ After retreating about 1200 km, something had to be done. 🛡️ **Order 227** 
 <div style="display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; margin: 0 0 1.25rem 0;">
   <div markdown="1" style="flex: 1 1 280px; min-width: 0;">
 
-**In history**, after occupying the eastern Soviet Union, the Nazis portrayed themselves as liberators. Picture 28 shows one such scene in Minsk. When you then kill people and send them to forced labor by nationality, trust vanishes. Many took guns and ammunition and went to the forests; new settlements appeared there. Partisan activity in occupied Ukraine and Belarus was very high. **In Hearts of Iron IV** you can organize and support partisans; they can sabotage supplies, provide intel, and help trigger uprisings.
+**In history**, after occupying the eastern Soviet Union, the Nazis portrayed themselves as liberators. Picture 29 shows one such scene in Minsk. When you then kill people and send them to forced labor by nationality, trust vanishes. Many took guns and ammunition and went to the forests; new settlements appeared there. Partisan activity in occupied Ukraine and Belarus was very high. **In Hearts of Iron IV** you can organize and support partisans; they can sabotage supplies, provide intel, and help trigger uprisings.
 
   </div>
   <div style="flex: 0 0 auto; width: 100%; max-width: 440px; display: flex; flex-direction: column; gap: 0.75rem;">
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image30.jpeg" alt="Factory evacuation east" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 29. When the European part was overrun, the USSR moved factories east; they recovered about 85% of capacity.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="29">
+      <img src="/images/opinions/great-patriotic-war/image30.jpeg" alt="Factory evacuation east" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 29</span>
+      <figcaption>A German-staged demonstration in occupied Minsk: the placard calls Hitler a “liberator”, written in a clumsy mix of Russian and Belarusian (Гітлер асвабадзіцель).</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image31.jpeg" alt="Industry relocation map" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 30. Relocating industry beyond the Urals so production could continue and the counterattack could be supplied.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="30">
+      <img src="/images/opinions/great-patriotic-war/image31.jpeg" alt="Industry relocation map" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 30</span>
+      <figcaption>Soviet partisans with PPSh submachine guns. By 1944 Belarus alone had over 370,000 partisans fighting in the German rear.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image32.png" alt="Propaganda poster" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 31. Wartime propaganda through media, books, films, and theatre.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="31">
+      <img src="/images/opinions/great-patriotic-war/image32.png" alt="Propaganda poster" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 31</span>
+      <figcaption>In the game, the Organization of the Partisans focus creates the Central Headquarters of the Partisan Movement, boosting sabotage and resistance in occupied states and unlocking two partisan propaganda campaigns. The real headquarters was set up in Moscow in May 1942.</figcaption>
     </figure>
   </div>
 </div>
@@ -299,20 +299,20 @@ After retreating about 1200 km, something had to be done. 🛡️ **Order 227** 
 
 **Historically**, propaganda was central for the Soviet Union through media, books, films, theatre. **In the game** you can enact decisions to run campaigns with specific bonuses. Soviet propaganda remains a fascinating subject (especially if you know Russian).
 
-<figure style="margin: 0.85rem 0 0 0;">
-  <img src="/images/opinions/great-patriotic-war/image34.png" alt="Soviet propaganda Agitprop" style="width: 100%; max-width: 360px; height: auto; display: block; border-radius: 4px;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 33. Propaganda was central for the Soviet Union; in the game you enact decisions to run campaigns with specific bonuses.</figcaption>
+<figure class="gpw-fig" style="margin: 0.85rem 0 0 0; max-width: 360px;" data-pic="33">
+  <img src="/images/opinions/great-patriotic-war/image34.png" alt="Soviet propaganda Agitprop" style="width: 100%; max-width: 360px; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 33</span>
+  <figcaption>The Agitprop decisions in the game: every campaign uses a real Soviet poster, from “Knowledge will break the chains of slavery” to “More metal, more weapons!” and “Death to the occupiers!”.</figcaption>
 </figure>
 
   </div>
   <div style="flex: 0 0 auto; width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 0.75rem;">
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image33.png" alt="Partisans in the game" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 32. In the game you can organize and support partisans to sabotage supplies, provide intel, and trigger uprisings.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="32">
+      <img src="/images/opinions/great-patriotic-war/image33.png" alt="Partisans in the game" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 32</span>
+      <figcaption>Running Agitprop campaigns in the game: “Glory to the Partisan Heroes!” is active for 180 days, next to Irakli Toidze's famous 1941 poster “The Motherland Calls!”.</figcaption>
     </figure>
-    <figure style="margin: 0;">
-      <img src="/images/opinions/great-patriotic-war/image35.jpeg" alt="British propaganda poster" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-      <figcaption style="font-size: 0.9em; font-style: italic;">Picture 34. An Allied propaganda poster from the period.</figcaption>
+    <figure class="gpw-fig" style="margin: 0;" data-pic="34">
+      <img src="/images/opinions/great-patriotic-war/image35.jpeg" alt="British propaganda poster" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 34</span>
+      <figcaption>“This man is your friend. Russian. He fights for freedom”: a 1942 US Office of Facts and Figures poster, one of a series of six showing Allied soldiers.</figcaption>
     </figure>
   </div>
 </div>
@@ -323,15 +323,15 @@ After retreating about 1200 km, something had to be done. 🛡️ **Order 227** 
 Supply is easy to overlook, but food and ammunition don't grow on the battlefield. **In history**, a **scorched-earth policy** was used by both sides: before retreating, the Soviets destroyed railways, roads, radio stations, supply depots. Partisans sabotaged infrastructure in the enemy rear. Weather also created supply issues: mud and snow blocked roads. Defenders were more used to the cold and mud; invaders struggled (for example from October to December 1941), and that was one reason the Moscow offensive failed. **In the game** supply, railways, and weather all affect your ability to fight.
 
   </div>
-  <figure style="flex: 0 0 auto; width: 100%; max-width: 400px; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image36.png" alt="Propaganda campaigns in game" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 35. Running propaganda campaigns in the game for their bonuses.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; width: 100%; max-width: 400px; margin: 0;" data-pic="35">
+    <img src="/images/opinions/great-patriotic-war/image36.png" alt="Propaganda campaigns in game" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 35</span>
+    <figcaption>In the game, the Scorched Earth action disables a state's railways before the enemy takes it, so the attacker can neither use nor repair them; here in Stanisławów, today's Ivano-Frankivsk in Ukraine.</figcaption>
   </figure>
 </div>
 
-<figure style="max-width: min(720px, 88%); margin: 0 auto 1.25rem auto;">
-  <img src="/images/opinions/great-patriotic-war/image37.png" alt="Supply and terrain in game" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 36. The text notes that supply, railways, and weather all affect your ability to fight; mud and snow blocked roads and helped defenders.</figcaption>
+<figure class="gpw-fig" style="max-width: min(720px, 88%); margin: 0 auto 1.25rem auto;" data-pic="36">
+  <img src="/images/opinions/great-patriotic-war/image37.png" alt="Supply and terrain in game" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 36</span>
+  <figcaption>German soldiers pushing a Mercedes-Benz truck through village mud. The autumn rasputitsa (“season of bad roads”) of October–November 1941 bogged down the German advance on Moscow.</figcaption>
 </figure>
 
 ## Operation Bagration in my universe
@@ -344,15 +344,15 @@ Supply is easy to overlook, but food and ammunition don't grow on the battlefiel
 As Guderian said after losing to the Soviet army: **"They are learning."** **In history**, after early failures the Soviets improved: battle-hardened soldiers and generals, better tactics. Operation Bagration was one of the most successful operations in history, ending German occupation of Soviet territory. There is another game about it: *Steel Division 2* (more tactical). Here I focus on **how I carried out a similar encirclement in Hearts of Iron IV**.
 
   </div>
-  <figure style="flex: 0 0 auto; width: 100%; max-width: 380px; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image39.jpeg" alt="Operation Bagration briefing map" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 37. Operation Bagration as shown in Steel Division II, the more tactical game mentioned in the next section.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; width: 100%; max-width: 380px; margin: 0;" data-pic="37">
+    <img src="/images/opinions/great-patriotic-war/image39.jpeg" alt="Operation Bagration briefing map" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 37</span>
+    <figcaption>Operation Bagration (June–August 1944) as shown in Steel Division II: four Soviet fronts against Army Group Centre, outnumbering it about four to one in men, eight to one in tanks and six to one in aircraft.</figcaption>
   </figure>
 </div>
 
-<figure style="max-width: 100%; margin: 0 0 1.25rem 0;">
-  <img src="/images/opinions/great-patriotic-war/image38.png" alt="Supply and attrition" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-  <figcaption style="font-size: 0.9em; font-style: italic;">Picture 38. When supply lines are cut, attrition sets in; in the war most supply went by rail.</figcaption>
+<figure class="gpw-fig" style="max-width: 100%; margin: 0 0 1.25rem 0;" data-pic="38">
+  <img src="/images/opinions/great-patriotic-war/image38.png" alt="Supply and attrition" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 38</span>
+  <figcaption>In the game, the Lessons of War focus stands for the Red Army learning from 1941: better division organization, faster experience gain, fewer experienced soldiers lost, and it unlocks the Order 227 decision.</figcaption>
 </figure>
 
 **In the game**, the Germans tried to encircle my divisions around Zhytomyr. The idea is not to push the whole front at once but to find weak spots, break through, and join two salients to encircle the frontline. The Germans also cut the railway from Kiev. In the war, most supply went by rail; cutting it meant attrition. To resupply, we had to build a new railway from Minsk to Zhytomyr. We did, got supplied, and could counterattack. If you stabilize the front, you can counter-attack and encircle the enemy yourself. As planned, the operation succeeded and the German army was encircled. In real life, controlling troops is much harder, but the principle is the same: cut the enemy off from supply without being cut off yourself.
@@ -463,48 +463,48 @@ html[data-theme="dark"] #gpw-encirc-root #gpw-swiper-encirc .swiper-scrollbar { 
   <div class="swiper" id="gpw-swiper-encirc">
     <div class="swiper-wrapper">
       <div class="swiper-slide">
-        <figure class="gpw-encirc__card">
+        <figure class="gpw-fig gpw-encirc__card" data-pic="39">
           <div class="gpw-encirc__ribbon" style="background: rgba(183, 28, 28, 0.92);">1 / 5 · Breakthrough</div>
           <div class="gpw-encirc__imgwrap">
-            <img src="/images/opinions/great-patriotic-war/image40.png" alt="Encirclement plan Zhytomyr" />
+            <img src="/images/opinions/great-patriotic-war/image40.png" alt="Encirclement plan Zhytomyr" /><span class="pic-num" aria-hidden="true">№ 39</span>
           </div>
-          <figcaption>Picture 39. The Germans tried to encircle my divisions around Zhytomyr; the idea is to find weak spots, break through, and join two salients.</figcaption>
+          <figcaption>May 1943: my divisions around Zhytomyr are nearly cut off, and the attrition warning shows units starving of supply.</figcaption>
         </figure>
       </div>
       <div class="swiper-slide">
-        <figure class="gpw-encirc__card">
+        <figure class="gpw-fig gpw-encirc__card" data-pic="40">
           <div class="gpw-encirc__ribbon" style="background: rgba(183, 28, 28, 0.85);">2 / 5 · Rail cut</div>
           <div class="gpw-encirc__imgwrap">
-            <img src="/images/opinions/great-patriotic-war/image41.png" alt="Railway cut from Kiev" />
+            <img src="/images/opinions/great-patriotic-war/image41.png" alt="Railway cut from Kiev" /><span class="pic-num" aria-hidden="true">№ 40</span>
           </div>
-          <figcaption>Picture 40. The Germans cut the railway from Kiev; to resupply we had to build a new railway from Minsk to Zhytomyr.</figcaption>
+          <figcaption>The supply map: the Germans have cut the railway from Kiev, so I queue a new line from Minsk through Bobruysk to Zhytomyr.</figcaption>
         </figure>
       </div>
       <div class="swiper-slide">
-        <figure class="gpw-encirc__card">
+        <figure class="gpw-fig gpw-encirc__card" data-pic="41">
           <div class="gpw-encirc__ribbon" style="background: rgba(183, 28, 28, 0.78);">3 / 5 · Counterattack</div>
           <div class="gpw-encirc__imgwrap">
-            <img src="/images/opinions/great-patriotic-war/image42.png" alt="Counterattack closing the pocket" />
+            <img src="/images/opinions/great-patriotic-war/image42.png" alt="Counterattack closing the pocket" /><span class="pic-num" aria-hidden="true">№ 41</span>
           </div>
-          <figcaption>Picture 41. After resupply we could counterattack; if you stabilize the front you can encircle the enemy yourself.</figcaption>
+          <figcaption>June 1943: resupplied, Ivan Konev's 7th Army of mechanized divisions counterattacks to the south.</figcaption>
         </figure>
       </div>
       <div class="swiper-slide">
-        <figure class="gpw-encirc__card">
+        <figure class="gpw-fig gpw-encirc__card" data-pic="42">
           <div class="gpw-encirc__ribbon" style="background: rgba(93, 16, 16, 0.95);">4 / 5 · Pocket closed</div>
           <div class="gpw-encirc__imgwrap">
-            <img src="/images/opinions/great-patriotic-war/image43.png" alt="Encirclement completed" />
+            <img src="/images/opinions/great-patriotic-war/image43.png" alt="Encirclement completed" /><span class="pic-num" aria-hidden="true">№ 42</span>
           </div>
-          <figcaption>Picture 42. As planned, the operation succeeded and the German army was encircled; the principle is the same as in real life.</figcaption>
+          <figcaption>July 1943: Semyon Timoshenko's cavalry closes the ring and the German army is encircled.</figcaption>
         </figure>
       </div>
       <div class="swiper-slide">
-        <figure class="gpw-encirc__card">
-          <div class="gpw-encirc__ribbon" style="background: rgba(120, 20, 20, 0.9);">5 / 5 · Stalingrad</div>
+        <figure class="gpw-fig gpw-encirc__card" data-pic="43">
+          <div class="gpw-encirc__ribbon" style="background: rgba(120, 20, 20, 0.9);">5 / 5 · Meanwhile, in real life</div>
           <div class="gpw-encirc__imgwrap">
-            <img src="/images/opinions/great-patriotic-war/image45.png" alt="Stalingrad in the game" />
+            <img src="/images/opinions/great-patriotic-war/image45.png" alt="Stalingrad in the game" /><span class="pic-num" aria-hidden="true">№ 43</span>
           </div>
-          <figcaption>Picture 43. Stalingrad was fought for every street and every floor; the quote below calls it "rat warfare" where the smarter, braver soldier won.</figcaption>
+          <figcaption>When you can manage the entire Soviet-German frontline, but can't manage a five-minute conversation with a girl.</figcaption>
         </figure>
       </div>
     </div>
@@ -541,7 +541,7 @@ Here's a quote about encirclements in war:
 > "A peculiarity of any encirclement battle… is that on the front line an enormous breach is created, which either requires a large number of reserves to be put into battle to plug the gap or requires a consolidating front to be extended on both sides of the void that has formed. The encirclement… of the 6th Army… led to precisely this situation."  
 > *Alexei Isaev*, *The Battle of Kharkov*
 
-After the encirclement and surrender of the German 6th Army at Stalingrad (the first such surrender in German military history since 1800), Germany lost the initiative. Stalingrad was fought for every street and every floor ("rat warfare"), where the smarter, braver, trickier soldier won. Picture 43 in the strip above shows the same idea in the game.
+After the encirclement and surrender of the German 6th Army at Stalingrad (the first such surrender in German military history since 1800), Germany lost the initiative. Stalingrad was fought for every street and every floor ("rat warfare"), where the smarter, braver, trickier soldier won.
 
 ## Afterword
 
@@ -553,9 +553,9 @@ After the encirclement and surrender of the German 6th Army at Stalingrad (the f
 After that victory the Soviet Union fought for another three years until the flag was raised over Berlin. This war was not fought with honor by the German side. When Soviet troops entered Nazi concentration camps in Poland, the world saw crimes it had not fully expected. At Auschwitz, thousands of bodies lay unburied. Millions, including children, were used as forced labor. During occupation of Ukraine, the population dropped sharply. Those killed were not only Jews but also Poles, Russians, Ukrainians, Belarussians, Serbs, etc. We should be grateful to those who gave their lives to stop these crimes.
 
   </div>
-  <figure style="flex: 0 0 auto; width: 100%; max-width: 340px; margin: 0;">
-    <img src="/images/opinions/great-patriotic-war/image46.jpeg" alt="Ruins after battle" style="width: 100%; height: auto; display: block; border-radius: 4px;" />
-    <figcaption style="font-size: 0.9em; font-style: italic;">Picture 44. The ruins left after the encirclement and surrender of the 6th Army at Stalingrad.</figcaption>
+  <figure class="gpw-fig" style="flex: 0 0 auto; width: 100%; max-width: 340px; margin: 0;" data-pic="44">
+    <img src="/images/opinions/great-patriotic-war/image46.jpeg" alt="Ruins after battle" style="width: 100%; height: auto; display: block; border-radius: 4px;" /><span class="pic-num" aria-hidden="true">№ 44</span>
+    <figcaption>Child survivors of Auschwitz behind the barbed wire, filmed by a Soviet army film crew of the 1st Ukrainian Front after the camp was liberated on 27 January 1945.</figcaption>
   </figure>
 </div>
 
