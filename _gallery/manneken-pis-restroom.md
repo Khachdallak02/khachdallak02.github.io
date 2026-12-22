@@ -1,7 +1,7 @@
 ---
-title: "Manneken Pis in his natural habitat, a restroom wall"
+title: "Manneken Pis in his natural habitat: a train station restroom, Brussels"
 collection: gallery
-excerpt: "Manneken Pis in his natural habitat, a restroom wall"
+excerpt: "Manneken Pis in his natural habitat: a train station restroom, Brussels"
 date: 2026-10-19
 country: "Belgium"
 header:
