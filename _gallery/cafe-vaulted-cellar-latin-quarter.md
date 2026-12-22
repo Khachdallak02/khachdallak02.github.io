@@ -1,7 +1,7 @@
 ---
-title: "Café with a vaulted stone cellar beneath the floor, Latin Quarter, Paris"
+title: "Café with a vaulted stone cellar, near the medieval city wall, Paris"
 collection: gallery
-excerpt: "Café with a vaulted stone cellar beneath the floor, Latin Quarter, Paris"
+excerpt: "Café with a vaulted stone cellar, near the medieval city wall, Paris"
 date: 2026-11-15
 country: "France"
 header:

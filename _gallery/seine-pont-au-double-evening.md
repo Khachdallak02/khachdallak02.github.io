@@ -1,7 +1,7 @@
 ---
-title: "Tour boat passing under the Pont au Double in the evening, Paris"
+title: "Evening tour boat on the Seine, Paris"
 collection: gallery
-excerpt: "Tour boat passing under the Pont au Double in the evening, Paris"
+excerpt: "Evening tour boat on the Seine, Paris"
 date: 2026-11-15
 country: "France"
 header:
